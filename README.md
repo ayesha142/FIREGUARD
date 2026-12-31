@@ -13,6 +13,10 @@ The system combines deep learning-based satellite image analysis with a virtual 
 
 The project demonstrates how Artificial Intelligence and Robotics concepts can contribute to forest monitoring and early fire-risk awareness.
 
+**FIREGUARD Dashboard:**
+
+![FIREGUARD Dashboard](screenshots/Screenshot_31-12-2026_11263_localhost.jpeg)
+
 ## 2. Project Objectives
 
 - Detect burned areas using AI and satellite imagery.
@@ -305,7 +309,3 @@ The model and dataset are credited to their respective creators. FIREGUARD integ
 
 **GitHub Repository:**  
 https://github.com/ayesha142/FIREGUARD
-
-**Project Dashboard Screenshot:**
-
-![FIREGUARD Dashboard](screenshots/Screenshot_31-12-2026_11263_localhost.jpeg)
