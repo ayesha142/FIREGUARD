@@ -1,4 +1,7 @@
+
+![FIREGUARD Project Banner](screenshots/fireguard-banner.png)
 # FIREGUARD
+
 ### AI-Based Forest Fire Detection and Robotic Monitoring System
 
 **An AI and Robotics Project**
