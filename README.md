@@ -104,9 +104,11 @@ Note: AI inference requires its separate Python environment and model dependenci
 
 ## 12. Project Team
 
-Group Name: NEXORA
 
-**Group Leader:**Ayesha Asif
+
+**Group Name:** NEXORA
+
+**Group Leader:** Ayesha Asif
 
 **Group Members:**
 - Yashffa Maryam
@@ -116,7 +118,6 @@ Group Name: NEXORA
 
 **Under the Supervision of:**  
 Sir Muzammil ul Rehman
-
 ---
 
 **Project Name:** FIREGUARD  
