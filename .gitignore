@@ -1,0 +1,14 @@
+venv/
+ai_venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db
+
+app_backup.py
+*.npy
+fireguard.db
+fireguard_uploaded_report.json
