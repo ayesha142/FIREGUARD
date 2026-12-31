@@ -11,7 +11,7 @@ FIREGUARD is an AI-based software prototype designed to support forest fire dete
 
 The system combines deep learning-based satellite image analysis with a virtual robotic monitoring simulation. It analyzes Sentinel-2 satellite imagery to identify burned areas and provides environmental risk assessments for different simulated forest zones.
 
-The project aims to demonstrate how Artificial Intelligence and Robotics concepts can contribute to forest monitoring and early fire-risk awareness.
+The project demonstrates how Artificial Intelligence and Robotics concepts can contribute to forest monitoring and early fire-risk awareness.
 
 ## 2. Project Objectives
 
@@ -69,6 +69,10 @@ The robot operates in a software simulation; no physical robot hardware is conne
 - Analysis of compatible 13-band Sentinel-2 imagery.
 - Pixel-level classification of satellite images.
 - Prediction visualization and class percentage reports.
+
+**AI Detection Interface:**
+
+![FIREGUARD AI Detection](screenshots/Screenshot_31-12-2026_1214_localhost.jpeg)
 
 ### 5.2 Satellite Image Classification
 
@@ -129,7 +133,15 @@ The dashboard provides:
 
 SQLite is used to store monitoring rounds and their associated readings for historical review.
 
-## 6. Technologies Used
+## 6. Monitoring Results and Mission Reports
+
+FIREGUARD provides a monitoring results interface for reviewing mission data, environmental conditions, risk assessment, and monitoring history.
+
+**Monitoring Results Interface:**
+
+![FIREGUARD Monitoring Results](screenshots/Screenshot_31-12-2026_12330_localhost.jpeg)
+
+## 7. Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -144,7 +156,7 @@ SQLite is used to store monitoring rounds and their associated readings for hist
 | Sentinel-2 | Satellite imagery source |
 | tifffile | TIFF image processing |
 
-## 7. AI Model and Dataset
+## 8. AI Model and Dataset
 
 **Model:** `neet1797/burn2scar-unet-r34`
 
@@ -154,13 +166,13 @@ The model uses U-Net with a ResNet34 backbone for satellite image segmentation.
 
 It requires compatible 13-band Sentinel-2 Level-1C imagery in the expected band order.
 
-Model repository:  
+**Model Repository:**  
 https://huggingface.co/neet1797/burn2scar-unet-r34
 
-Dataset repository:  
+**Dataset Repository:**  
 https://huggingface.co/datasets/neet1797/burn2scar
 
-## 8. Project Structure
+## 9. Project Structure
 
 The main project files include:
 
@@ -173,8 +185,9 @@ The main project files include:
 - `.streamlit/config.toml` – Streamlit configuration.
 - `fireguard_test_comparison.png` – Test comparison visualization.
 - `fireguard_uploaded_prediction.png` – Saved prediction visualization.
+- `screenshots/` – Project interface screenshots.
 
-## 9. Installation and Execution
+## 10. Installation and Execution
 
 ### System Requirements
 
@@ -188,7 +201,9 @@ The main project files include:
 
 Clone the repository:
 
-`git clone https://github.com/ayesha142/FIREGUARD.git`
+```bash
+git clone https://github.com/ayesha142/FIREGUARD.git
+```
 
 ### Step 2: Open the Project
 
@@ -204,13 +219,17 @@ The AI inference component uses a separate Python environment from the main Stre
 
 Open the VS Code terminal in the project directory and execute:
 
-`.\venv\Scripts\python.exe -m streamlit run app.py`
+```powershell
+.\venv\Scripts\python.exe -m streamlit run app.py
+```
 
 ### Step 5: Open the Dashboard
 
 Open the following address in your browser:
 
-`http://localhost:8501`
+```text
+http://localhost:8501
+```
 
 The FIREGUARD dashboard will be displayed.
 
@@ -220,7 +239,7 @@ AI inference requires a compatible 13-band Sentinel-2 TIFF image and the require
 
 A normal single-band image is not a substitute for the expected 13-band input.
 
-## 10. Testing and Validation
+## 11. Testing and Validation
 
 The project has been tested using sample and unseen satellite imagery.
 
@@ -237,7 +256,7 @@ These metrics represent one unseen test tile and should not be interpreted as fu
 
 The Streamlit dashboard, monitoring reports, mission history, and virtual robot simulation have also been tested.
 
-## 11. Current Limitations
+## 12. Current Limitations
 
 - Robot monitoring is software-based simulation, not a physical robot.
 - Real-time satellite data integration is not implemented.
@@ -247,7 +266,7 @@ The Streamlit dashboard, monitoring reports, mission history, and virtual robot 
 - Uploaded satellite imagery is not geographically linked to the six virtual monitoring zones.
 - The system provides monitoring and risk-assessment support, not confirmed real-world fire alerts.
 
-## 12. Future Development
+## 13. Future Development
 
 Possible future improvements include:
 
@@ -260,7 +279,7 @@ Possible future improvements include:
 - More advanced autonomous monitoring and navigation.
 - Geographic integration of satellite findings with monitoring zones.
 
-## 13. References and Credits
+## 14. References and Credits
 
 **AI Model:**  
 https://huggingface.co/neet1797/burn2scar-unet-r34
@@ -276,7 +295,7 @@ The model and dataset are credited to their respective creators. FIREGUARD integ
 
 ---
 
-## 14. Project Repository
+## 15. Project Repository
 
 **Project Name:** FIREGUARD
 
@@ -286,3 +305,7 @@ The model and dataset are credited to their respective creators. FIREGUARD integ
 
 **GitHub Repository:**  
 https://github.com/ayesha142/FIREGUARD
+
+**Project Dashboard Screenshot:**
+
+![FIREGUARD Dashboard](screenshots/Screenshot_31-12-2026_11263_localhost.jpeg)
